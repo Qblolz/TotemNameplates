@@ -198,6 +198,7 @@ local TEST_DUMMY_NAMES = {
     "Тренировочный манекен", -- Training Dummy (ruRU)
     "Training Dummy",
     "Training dummy",
+    "Всепожирающая эктоплазма",
 }
 
 local function IsTestDummyName(name)
@@ -977,13 +978,13 @@ local function LayoutSettingsPanel(panel)
     local x2 = math.max(210, cardWidth * 0.34)
     local x3 = math.max(430, cardWidth * 0.68)
     panel.cbEnabled:ClearAllPoints()
-    panel.cbEnabled:SetPoint("TOPLEFT", card, "TOPLEFT", x1, -58)
+    panel.cbEnabled:SetPoint("TOPLEFT", card, "TOPLEFT", x1, -74)
     panel.cbName:ClearAllPoints()
-    panel.cbName:SetPoint("TOPLEFT", card, "TOPLEFT", x2, -58)
+    panel.cbName:SetPoint("TOPLEFT", card, "TOPLEFT", x2, -74)
     panel.cbClick:ClearAllPoints()
-    panel.cbClick:SetPoint("TOPLEFT", card, "TOPLEFT", x3, -58)
+    panel.cbClick:SetPoint("TOPLEFT", card, "TOPLEFT", x3, -74)
     panel.cbTest:ClearAllPoints()
-    panel.cbTest:SetPoint("TOPLEFT", card, "TOPLEFT", x1, -86)
+    panel.cbTest:SetPoint("TOPLEFT", card, "TOPLEFT", x1, -102)
 
     local margin = 16
     local gap = 20
@@ -997,7 +998,7 @@ local function LayoutSettingsPanel(panel)
         local slider, label = sliders[index][1], sliders[index][2]
         local x = margin + (index - 1) * (colWidth + gap)
         slider:ClearAllPoints()
-        slider:SetPoint("TOPLEFT", card, "TOPLEFT", x, -124)
+        slider:SetPoint("TOPLEFT", card, "TOPLEFT", x, -146)
         slider:SetWidth(colWidth - 4)
         label:ClearAllPoints()
         label:SetPoint("BOTTOMLEFT", slider, "TOPLEFT", 0, 3)
@@ -1082,7 +1083,8 @@ local function EnsureSettingsPanel()
     note:SetPoint("TOPRIGHT", card, "TOPRIGHT", -12, -8)
     note:SetJustifyH("LEFT")
     note:SetText("Replaces WotLK totem nameplates with the totem's spell icon. "
-        .. "Requires the new nameplate renderer (nameplateEnableNew = 1).")
+        .. "Requires the new nameplate renderer (nameplateEnableNew = 1). "
+        .. "Click area expansion only works out of combat (applied after combat ends).")
 
     local statusText = card:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
     statusText:SetPoint("TOPLEFT", note, "BOTTOMLEFT", 0, -4)
