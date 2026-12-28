@@ -1,0 +1,9 @@
+## Interface: 50400
+## Title: TotemNameplates
+## Notes: Replaces WotLK totem nameplates with the totem's spell icon
+## Version: 1.8.0
+## Author: Qblolz
+## SavedVariables: TotemNameplatesDB
+## X-Category: Interface Enhancements
+
+TotemNameplates.lua
