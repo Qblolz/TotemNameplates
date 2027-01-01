@@ -1,4 +1,5 @@
 ## Interface: 50400
+## X-SIRUS-VERSION: 1
 ## Title: TotemNameplates
 ## Notes: Replaces WotLK totem nameplates with the totem's spell icon
 ## Version: 1.8.0
